@@ -1,0 +1,58 @@
+.custom-navbar {
+  background-color: #a82a0d;
+}
+
+.navbar-nav {
+  gap: 0.15rem;
+  margin-right: 2rem;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.custom-navbar .nav-link {
+  color: #ffffff;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #dddddd;
+}
+
+.navbar-search {
+  display: flex;
+  flex: 1;
+  max-width: 45rem;
+  margin-left: 2rem;
+  margin-right: 1rem;
+}
+
+.navbar-search .search-input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+}
+
+.navbar-search .search-dropdown {
+  width: 8rem;
+  flex-shrink: 0;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    gap: 0.15rem;
+    margin-right: 0;
+  }
+
+  .navbar-nav .nav-link {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+  }
+
+  .navbar-search {
+    margin-top: 1.5rem;
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
